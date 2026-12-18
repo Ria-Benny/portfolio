@@ -1,0 +1,57 @@
+/* The whole page */
+body {
+    background-color: pink;      /* page color */
+    font-family: Arial, sans-serif; /* font for all text */
+    text-align: center;            /* center everything */
+}
+
+/* The white box that holds everything (class="card") */
+.card {
+    background-color: white;
+    width: 400px;                  /* how wide the box is */
+    margin: 40px auto;             /* space outside; auto centers it */
+    padding: 20px;                 /* space inside the box */
+    border: 4px solid purple;      /* thickness, style, color */
+    border-radius: 20px;           /* rounded corners */
+}
+
+/* Big title */
+h1 {
+    color: hotpink;
+}
+
+/* Smaller headings */
+h2, h3 {
+    color: teal;
+}
+
+/* Your photo (class="profile") */
+.profile {
+    width: 150px;
+    height: 150px;
+    border: 4px solid hotpink;
+}
+
+/* The list of hobbies */
+ul {
+    padding: 0;
+}
+
+li {
+    background-color: orange;
+    display: inline-block;         /* puts the items side by side */
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* The link */
+a {
+    color: purple;
+    font-weight: bold;
+}
+
+/* When the mouse is over the link */
+a:hover {
+    color: hotpink;
+}
