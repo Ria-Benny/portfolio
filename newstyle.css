@@ -1,0 +1,27 @@
+body {
+    background-color: black;
+    font-family: "Lucida Sans Unicode";
+    text-align: center;
+}
+
+h1 {
+    color: pink;
+}
+
+p {
+    color: yellow;
+}
+
+.demo {
+    color: hotpink;
+}
+
+ul {
+    color: blue;
+}
+
+.cat {
+    width: 150px;
+    height: 250px;
+    border: 10px solid hotpink;
+}
